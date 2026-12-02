@@ -31,12 +31,12 @@ svg.bar{margin:14px 0 16px 5px;transform:scaleX(.93);transform-origin:0 0}
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="311.80698464270046" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="311.80698464270046" y="0" width="78.57705746738935" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="390.3840421100898" y="0" width="50.459046825009246" height="8" fill="#222c37"/>
-                    <rect mask="url(#languages-bar)" x="440.84308893509905" y="0" width="8.495179376785808" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="449.33826831188486" y="0" width="8.345260480964212" height="8" fill="#aace60"/>
-                    <rect mask="url(#languages-bar)" x="457.6835287928491" y="0" width="2.3164712071509204" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="312.1339047509087" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="312.1339047509087" y="0" width="78.26441564329595" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="390.3983203942047" y="0" width="50.134869613443875" height="8" fill="#222c37"/>
+                    <rect mask="url(#languages-bar)" x="440.53319000764856" y="0" width="8.872575906770445" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="449.40576591441896" y="0" width="8.291645848054326" height="8" fill="#aace60"/>
+                    <rect mask="url(#languages-bar)" x="457.6974117624733" y="0" width="2.302588237526694" height="8" fill="#555555"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -48,7 +48,7 @@ svg.bar{margin:14px 0 16px 5px;transform:scaleX(.93);transform-origin:0 0}
                                 C#
                             </div>
                             <small>
-                                <div>67.78%</div>
+                                <div>67.86%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -59,7 +59,7 @@ svg.bar{margin:14px 0 16px 5px;transform:scaleX(.93);transform-origin:0 0}
                                 ShaderLab
                             </div>
                             <small>
-                                <div>10.97%</div>
+                                <div>10.9%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -70,7 +70,7 @@ svg.bar{margin:14px 0 16px 5px;transform:scaleX(.93);transform-origin:0 0}
                                 HLSL
                             </div>
                             <small>
-                                <div>1.81%</div>
+                                <div>1.8%</div>
                             </small>
                         </div>
                     </section>
@@ -83,7 +83,7 @@ svg.bar{margin:14px 0 16px 5px;transform:scaleX(.93);transform-origin:0 0}
                                 C++
                             </div>
                             <small>
-                                <div>17.08%</div>
+                                <div>17.01%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -94,7 +94,7 @@ svg.bar{margin:14px 0 16px 5px;transform:scaleX(.93);transform-origin:0 0}
                                 Python
                             </div>
                             <small>
-                                <div>1.85%</div>
+                                <div>1.93%</div>
                             </small>
                         </div>
                         <div class="field language details">
