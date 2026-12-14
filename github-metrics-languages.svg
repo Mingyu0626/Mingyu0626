@@ -31,12 +31,12 @@ svg.bar{margin:14px 0 16px 5px;transform:scaleX(.93);transform-origin:0 0}
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="312.1078553120622" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="312.1078553120622" y="0" width="78.48631179518893" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="390.5941671072511" y="0" width="49.139723828052325" height="8" fill="#222c37"/>
-                    <rect mask="url(#languages-bar)" x="439.73389093530346" y="0" width="9.947670398331399" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="449.6815613336349" y="0" width="8.051522959516694" height="8" fill="#aace60"/>
-                    <rect mask="url(#languages-bar)" x="457.73308429315153" y="0" width="2.2669157068484154" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="313.7979951918751" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="313.7979951918751" y="0" width="76.93164577790459" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="390.72964096977967" y="0" width="48.728638996211906" height="8" fill="#222c37"/>
+                    <rect mask="url(#languages-bar)" x="439.4582799659916" y="0" width="9.750625782962185" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="449.2089057489538" y="0" width="8.56908187489173" height="8" fill="#aace60"/>
+                    <rect mask="url(#languages-bar)" x="457.77798762384555" y="0" width="2.222012376154497" height="8" fill="#555555"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -48,7 +48,7 @@ svg.bar{margin:14px 0 16px 5px;transform:scaleX(.93);transform-origin:0 0}
                                 C#
                             </div>
                             <small>
-                                <div>67.85%</div>
+                                <div>68.22%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -59,7 +59,7 @@ svg.bar{margin:14px 0 16px 5px;transform:scaleX(.93);transform-origin:0 0}
                                 ShaderLab
                             </div>
                             <small>
-                                <div>10.68%</div>
+                                <div>10.59%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -70,7 +70,7 @@ svg.bar{margin:14px 0 16px 5px;transform:scaleX(.93);transform-origin:0 0}
                                 HLSL
                             </div>
                             <small>
-                                <div>1.75%</div>
+                                <div>1.86%</div>
                             </small>
                         </div>
                     </section>
@@ -83,7 +83,7 @@ svg.bar{margin:14px 0 16px 5px;transform:scaleX(.93);transform-origin:0 0}
                                 C++
                             </div>
                             <small>
-                                <div>17.06%</div>
+                                <div>16.72%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -94,7 +94,7 @@ svg.bar{margin:14px 0 16px 5px;transform:scaleX(.93);transform-origin:0 0}
                                 Python
                             </div>
                             <small>
-                                <div>2.16%</div>
+                                <div>2.12%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -105,7 +105,7 @@ svg.bar{margin:14px 0 16px 5px;transform:scaleX(.93);transform-origin:0 0}
                                 C
                             </div>
                             <small>
-                                <div>0.49%</div>
+                                <div>0.48%</div>
                             </small>
                         </div>
                     </section>
