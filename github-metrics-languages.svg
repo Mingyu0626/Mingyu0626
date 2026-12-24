@@ -31,12 +31,12 @@ svg.bar{margin:14px 0 16px 5px;transform:scaleX(.93);transform-origin:0 0}
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="314.61406650502846" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="314.61406650502846" y="0" width="76.41455696199078" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="391.02862346701926" y="0" width="48.39037378739015" height="8" fill="#222c37"/>
-                    <rect mask="url(#languages-bar)" x="439.4189972544094" y="0" width="9.906064791321334" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="449.32506204573076" y="0" width="8.504589143694455" height="8" fill="#aace60"/>
-                    <rect mask="url(#languages-bar)" x="457.8296511894252" y="0" width="2.1703488105748243" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="314.62318005443973" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="314.62318005443973" y="0" width="76.40976689857908" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="391.0329469530188" y="0" width="48.38734042610176" height="8" fill="#222c37"/>
+                    <rect mask="url(#languages-bar)" x="439.42028737912057" y="0" width="9.905443827457935" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="449.3257312065785" y="0" width="8.504056031642138" height="8" fill="#aace60"/>
+                    <rect mask="url(#languages-bar)" x="457.8297872382206" y="0" width="2.1702127617793914" height="8" fill="#555555"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -48,7 +48,7 @@ svg.bar{margin:14px 0 16px 5px;transform:scaleX(.93);transform-origin:0 0}
                                 C#
                             </div>
                             <small>
-                                <div>68.39%</div>
+                                <div>68.4%</div>
                             </small>
                         </div>
                         <div class="field language details">
